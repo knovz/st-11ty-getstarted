@@ -1,0 +1,24 @@
+{
+  "name": "st-11ty-getstarted",
+  "version": "1.0.0",
+  "description": "11ty v3 get started",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/knovz/st-11ty-getstarted.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "BSD-3-Clause",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/knovz/st-11ty-getstarted/issues"
+  },
+  "homepage": "https://github.com/knovz/st-11ty-getstarted#readme",
+  "dependencies": {
+    "@11ty/eleventy": "^3.1.6"
+  }
+}
