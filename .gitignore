@@ -1,3 +1,6 @@
+# 11ty generated site
+_site/
+
 # Logs
 logs
 *.log
